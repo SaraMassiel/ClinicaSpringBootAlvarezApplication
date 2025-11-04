@@ -12,6 +12,7 @@ public class Medico {
     @Id
     @GeneratedValue
     private Integer id;
+
     private String nombre;
     private String apellido;
     private String especialidad;
